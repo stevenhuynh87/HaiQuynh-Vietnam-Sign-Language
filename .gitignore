@@ -1,0 +1,22 @@
+# Dữ liệu (không commit video/dataset)
+dataset/
+data/
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.zip
+*.pkl
+
+# Checkpoint
+*.pth
+*.pt
+*.ckpt
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+.venv/
+venv/
